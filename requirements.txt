@@ -3,3 +3,5 @@ pandas
 numpy
 PyPDF2
 scikit-fuzzy
+scipy
+networkx
